@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include "/Users/henry2112/Desktop/cse3150/labs/lab2/starter/include/logger.h"
+#include "logger.h"
 using std::cout; using std::cin; using std::endl;
 
 int main(int argc, char* argv[]) {
