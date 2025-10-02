@@ -1,4 +1,4 @@
-#include "/Users/henry2112/Desktop/cse3150/labs/lab2/starter/include/logger.h"
+#include "logger.h"
 #include <string>
 #include <iostream>
 
@@ -9,7 +9,7 @@ void addReading(const std::string& label, double value,
                 int& size, int capacity) {
     // TODO: throw "Full" if size == capacity, else insert and ++size
     if (size == capacity){
-        throw "Full";
+        throw std::string("Full");
     }
     labels[size] = label;
     values[size] = value;
@@ -24,13 +24,13 @@ void updateValue(double* valuePtr, double newValue) {
 
 void printReading(const std::string& label, const double& value) {
     // TODO: pretty-print one reading
-    std::cout << label << "- " << value << std::endl;
+    std::cout << label << ": " << value << std::endl;
 }
 
 double average(const double values[], int size) {
     // TODO: throw "Empty" if size==0, else compute average
     if (size == 0){
-        throw "Empty";
+        throw std::string("Empty");
     }
 
     double sum = 0;
@@ -43,7 +43,7 @@ double average(const double values[], int size) {
 double minValue(const double values[], int size) {
     // TODO: throw "Empty" if size==0, else compute min
     if (size == 0){
-        throw "Empty";
+        throw std::string("Empty");
     }
 
     double min = values[0];
@@ -59,7 +59,7 @@ double minValue(const double values[], int size) {
 double maxValue(const double values[], int size) {
     // TODO: throw "Empty" if size==0, else compute max
     if (size == 0){
-        throw "Empty";
+        throw std::string("Empty");
     }
 
     double max = values[0];
